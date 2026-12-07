@@ -85,7 +85,7 @@ Telecom_Analysis/
 ```
 
 ## 👨‍💻 Author
-**Vivek Mankar**
+**Om Hiwale**
 
 GitHub: [om-designer](https://github.com/om-designer)
 
