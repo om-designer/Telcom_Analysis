@@ -1,0 +1,5 @@
+region,total_customers,incident_free_customers,total_revenue,standard_incident_free_pct,revenue_weighted_incident_free_pct,difference_pct
+East,110,0,563127.23,0.0,0.0,0.0
+North,108,0,511179.0,0.0,0.0,0.0
+South,86,0,474403.32,0.0,0.0,0.0
+West,96,0,514138.89,0.0,0.0,0.0

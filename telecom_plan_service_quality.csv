@@ -1,0 +1,5 @@
+plan,total_customers,incident_free_customers,total_revenue,standard_incident_free_pct,revenue_weighted_incident_free_pct,difference_pct
+Basic,122,0,305769.89,0.0,0.0,0.0
+Plus,132,0,532815.6,0.0,0.0,0.0
+Premium,87,0,615119.87,0.0,0.0,0.0
+Unlimited,59,0,609143.08,0.0,0.0,0.0
